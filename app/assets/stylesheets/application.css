@@ -13,3 +13,46 @@
  *= require_tree .
  *= require_self
  */
+body {
+  background-color: #000; /* Black backg
+  color: #FFD700; /* Gold text */
+  font-family: "Poppins", "Segoe UI", san
+  margin: 0;
+  padding: 0;
+}
+
+
+.vh-100 {
+  min-height: 100vh;
+}
+
+
+h1 {
+  color: #FFD700;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(255, 215, 0
+}
+
+.input-group {
+  box-shadow: 0 0 15px rgba(255, 215, 0,
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Input styling */
+.form-control {
+  background-color: #111;
+  color: #FFD700;
+  border: 1px solid #FFD700;
+}
+
+.form-control:focus {
+  background-color: #111;
+  color: #fff;
+  border-color: #FFC107;
+  box-shadow: 0 0 8px #FFD700;
+}
+
+.btn-outline-primary {
+  background-color: #FFD700; }
